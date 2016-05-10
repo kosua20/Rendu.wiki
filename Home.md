@@ -1,8 +1,15 @@
 *Welcome to the GL_Template wiki!*
 
 #Steps
-- Theoretical introduction
-- Technical introduction
+- Theoretical introduction: 
+ - pinhole camera
+ - frames
+ - matrices
+ - homogeneous coordinates
+- Technical introduction:
+ - OpenGL pipeline
+ - Rasterization
+ - Depth buufer, framebuffer
 - General setup (glm, glew, glfw)
 - Main loop
 - Interactions
