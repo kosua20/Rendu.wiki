@@ -9,7 +9,8 @@
 - Technical introduction:
  - OpenGL pipeline
  - Rasterization
- - Depth buufer, framebuffer
+ - Depth buffer, framebuffers
+ - Vertex buffers, vertex arrays
 - General setup (glm, glew, glfw)
 - Main loop
 - Interactions
