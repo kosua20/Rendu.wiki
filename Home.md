@@ -11,17 +11,17 @@
  - Rasterization
  - Depth buffer, framebuffers
  - Vertex buffers, vertex arrays
-- General setup (glm, glew, glfw) [code:done]
-- Main loop [code:done]
-- Interactions [code:done]
-- Programs and shaders compilation [code:done]
-- Errors and tips [code:done]
-- Rendering basic geometry [code:done]
-- Simple shaders [code:done]
-- Uniforms [code:done]
-- Textures [code:done]
-- Attributes
-- Moving to 3D using matrix
+- General setup (glm, glew, glfw) **[code:done]**
+- Main loop **[code:done]**
+- Interactions **[code:done]**
+- Programs and shaders compilation **[code:done]**
+- Errors and tips **[code:done]**
+- Rendering basic geometry **[code:done]**
+- Simple shaders **[code:done]**
+- Uniforms **[code:done]**
+- Textures **[code:done]**
+- Attributes **[code:done]**
+- Moving to 3D using matrix **[code:wip]**
 - Camera
 - Element arrays
 - Meshes loading
