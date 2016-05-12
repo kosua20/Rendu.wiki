@@ -1,0 +1,1 @@
+glew, glfw3, glm, lodepng
