@@ -21,8 +21,8 @@
 - Uniforms **[code:done, page:todo]**
 - Textures **[code:done, page:todo]**
 - Attributes **[code:done, page:todo]**
-- Moving to 3D using matrix **[code:wip, page:todo]**
-- Camera **[code:todo, page:todo]**
+- Moving to 3D using matrix **[code:done, page:todo]**
+- Camera **[code:wip, page:todo]**
 - Element arrays **[code:todo, page:todo]**
 - Meshes loading **[code:todo, page:todo]**
 - Lighting **[code:todo, page:todo]**
