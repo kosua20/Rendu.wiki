@@ -23,8 +23,8 @@
 - Attributes **[code:done, page:todo]**
 - Moving to 3D using matrix **[code:done, page:todo]**
 - Camera **[code:done, page:todo]**
-- Element arrays **[code:wip, page:todo]**
-- Meshes loading **[code:todo, page:todo]**
+- Element arrays **[code:done, page:todo]**
+- Meshes loading **[code:wip, page:todo]**
 - Lighting **[code:todo, page:todo]**
 - Shadow maps **[code:todo, page:todo]**
 - Particles **[code:todo, page:todo]**
