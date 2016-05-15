@@ -22,8 +22,8 @@
 - Textures **[code:done, page:todo]**
 - Attributes **[code:done, page:todo]**
 - Moving to 3D using matrix **[code:done, page:todo]**
-- Camera **[code:wip, page:todo]**
-- Element arrays **[code:todo, page:todo]**
+- Camera **[code:done, page:todo]**
+- Element arrays **[code:wip, page:todo]**
 - Meshes loading **[code:todo, page:todo]**
 - Lighting **[code:todo, page:todo]**
 - Shadow maps **[code:todo, page:todo]**
