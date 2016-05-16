@@ -24,8 +24,9 @@
 - Moving to 3D using matrix **[code:done, page:todo]**
 - Camera **[code:done, page:todo]**
 - Element arrays **[code:done, page:todo]**
-- Meshes loading **[code:wip, page:todo]**
-- Lighting **[code:todo, page:todo]**
+- Meshes loading **[code:done, page:todo]**
+- Lighting **[code:done, page:todo]**
+- Complex uniforms **[code:todo, page:todo]**
 - Shadow maps **[code:todo, page:todo]**
 - Particles **[code:todo, page:todo]**
 - Geometry shaders **[code:todo, page:todo]**
