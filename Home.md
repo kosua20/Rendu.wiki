@@ -27,7 +27,9 @@
 - Meshes loading **[code:done, page:todo]**
 - Lighting **[code:done, page:todo]**
 - Complex uniforms **[code:done, page:todo]**
+
 [Pause]
+
 - Shadow maps **[code:todo, page:todo]**
 - Particles **[code:todo, page:todo]**
 - Geometry shaders **[code:todo, page:todo]**
