@@ -27,6 +27,7 @@
 - Meshes loading **[code:done, page:todo]**
 - Lighting **[code:done, page:todo]**
 - Complex uniforms **[code:done, page:todo]**
+- Texture and Normal maps **[code:wip, page:todo]**
 
 [Pause]
 
