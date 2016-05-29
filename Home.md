@@ -1,21 +1,17 @@
 *Welcome to the GL_Template wiki!*
 
 #Steps
-- Theoretical introduction: **[page:todo]**
- - pinhole camera
- - frames
- - matrices
- - homogeneous coordinates
+- Theoretical introduction: **[page:wip]**
 - Technical introduction: **[page:todo]**
  - OpenGL pipeline
  - Rasterization
  - Depth buffer, framebuffers
  - Vertex buffers, vertex arrays
-- General setup (glm, glew, glfw) **[code:done, page:todo]**
-- Main loop **[code:done, page:todo]**
-- Interactions **[code:done, page:todo]**
-- Programs and shaders compilation **[code:done, page:todo]**
-- Errors and tips **[code:done, page:todo]**
+- General setup (glm, glew, glfw) **[code:done, page:done]**
+- Main loop **[code:done, page:done]**
+- Interactions **[code:done, page:done]**
+- Programs and shaders compilation **[code:done, page:done]**
+- Errors and tips **[code:done, page:done]**
 - Rendering basic geometry **[code:done, page:todo]**
 - Simple shaders **[code:done, page:todo]**
 - Uniforms **[code:done, page:todo]**
@@ -27,7 +23,9 @@
 - Meshes loading **[code:done, page:todo]**
 - Lighting **[code:done, page:todo]**
 - Complex uniforms **[code:done, page:todo]**
-- Texture and Normal maps **[code:wip, page:todo]**
+- Texture and Normal maps **[code:done, page:todo]**
+- Effect maps and environment mapping **[code:wip, page:todo]**
+- Cubemap **[code:todo, page:todo]**
 
 [Pause]
 
