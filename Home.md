@@ -12,7 +12,7 @@
 - Simple shaders 
 - Uniforms 
 
-[Explanations stops here]
+[Explanations stop here]
 
 - Textures 
 - Attributes 
