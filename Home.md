@@ -27,10 +27,12 @@
 - Cubemap : skybox
 - Environment mapping: specular, irradiance map
 - Gamma correction
+- Simple framebuffer
 
 [Code stops here]
 
 - Shadow maps
 - Particles
 - Geometry shaders
+- Physically based rendering
 - Deferred shading
