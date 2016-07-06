@@ -32,6 +32,7 @@
 [Code stops here]
 
 - Shadow maps
+- Antialiasing
 - Particles
 - Geometry shaders
 - Physically based rendering
