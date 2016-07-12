@@ -28,11 +28,12 @@
 - Environment mapping: specular, irradiance map
 - Gamma correction
 - Simple framebuffer
+- Shadow maps
 
 [Code stops here]
 
-- Shadow maps
 - Antialiasing
+- God rays - Other raymarching techniques
 - Particles
 - Geometry shaders
 - Physically based rendering
