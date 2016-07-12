@@ -33,7 +33,7 @@
 [Code stops here]
 
 - Antialiasing
-- God rays - Other raymarching techniques
+- Raymarching techniques (SSR ?)
 - Particles
 - Geometry shaders
 - Physically based rendering
