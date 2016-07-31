@@ -39,3 +39,4 @@
 - HDR, bloom
 - Physically based rendering
 - Deferred shading
+- UI elements, text rendering
