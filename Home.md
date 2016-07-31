@@ -36,5 +36,6 @@
 - Raymarching techniques (SSR ?)
 - Particles
 - Geometry shaders
+- HDR, bloom
 - Physically based rendering
 - Deferred shading
