@@ -34,11 +34,11 @@
 
 [Code stops here]
 
-- SSAO
-- Raymarching techniques (SSR ?)
-- Particles
+- Particles, instanced drawing
+- UI elements, text rendering
 - Geometry shaders
 - HDR, bloom
 - Physically based rendering
+- Raymarching techniques (SSR ?)
 - Deferred shading
-- UI elements, text rendering
+- SSAO
