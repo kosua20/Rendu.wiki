@@ -30,9 +30,11 @@
 - Simple framebuffer
 - Shadow maps
 - Antialiasing
+- Distinct render and display resolutions.
 
 [Code stops here]
 
+- SSAO
 - Raymarching techniques (SSR ?)
 - Particles
 - Geometry shaders
