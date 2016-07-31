@@ -29,10 +29,10 @@
 - Gamma correction
 - Simple framebuffer
 - Shadow maps
+- Antialiasing
 
 [Code stops here]
 
-- Antialiasing
 - Raymarching techniques (SSR ?)
 - Particles
 - Geometry shaders
