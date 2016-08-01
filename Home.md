@@ -30,10 +30,10 @@
 - Simple framebuffer
 - Shadow maps
 - Antialiasing
-- Distinct render and display resolutions.
+- Distinct render and display resolutions
 
 [Code stops here]
-
+- Parallax mapping
 - Particles, instanced drawing
 - UI elements, text rendering
 - Geometry shaders
