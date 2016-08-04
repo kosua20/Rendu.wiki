@@ -42,4 +42,4 @@
 - Physically based rendering
 - Raymarching techniques (SSR ?)
 - Deferred shading
-- SSAO (+ occlusion for parallax mapping)
+- SSAO
