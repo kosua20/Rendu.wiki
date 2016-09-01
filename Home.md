@@ -32,14 +32,15 @@
 - Antialiasing
 - Distinct render and display resolutions
 - Parallax mapping
+- Variance shadow maps
 
 [Code stops here]
 
+- HDR, bloom
+- Deferred shading
+- SSAO
 - Particles, instanced drawing
 - UI elements, text rendering
 - Geometry shaders
-- HDR, bloom
 - Physically based rendering
 - Raymarching techniques (SSR ?)
-- Deferred shading
-- SSAO
