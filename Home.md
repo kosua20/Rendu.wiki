@@ -36,9 +36,9 @@
 
 [Code stops here]
 
-- HDR, bloom
 - Deferred shading
 - SSAO
+- HDR, bloom
 - Particles, instanced drawing
 - UI elements, text rendering
 - Geometry shaders
