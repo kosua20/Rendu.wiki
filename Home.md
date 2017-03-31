@@ -1,6 +1,6 @@
 *Welcome to the GL_Template wiki!*
 
-#Steps
+# Steps
 - Theoretical introduction
 - Technical introduction
 - General setup (glm, glew, glfw) 
@@ -33,14 +33,15 @@
 - Distinct render and display resolutions
 - Parallax mapping
 - Variance shadow maps
+- Deferred shading
+- SSAO
 
 [Code stops here]
 
-- Deferred shading
-- SSAO
 - HDR, bloom
-- Particles, instanced drawing
-- UI elements, text rendering
-- Geometry shaders
 - Physically based rendering
 - Raymarching techniques (SSR ?)
+- UI elements, text rendering
+- Particles, instanced drawing
+- Geometry shaders ? TFb ?
+- Tessellation ?
