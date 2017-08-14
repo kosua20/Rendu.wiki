@@ -42,6 +42,7 @@
 - Physically based rendering
 - Raymarching techniques (SSR ?)
 - UI elements, text rendering
+- Temporal AA ?
 - Particles, instanced drawing
 - Geometry shaders ? TFb ?
 - Tessellation ? 
