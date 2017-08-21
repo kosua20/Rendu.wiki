@@ -35,9 +35,6 @@
 - Variance shadow maps
 - Deferred shading
 - SSAO
-
-[Code stops here]
-
 - HDR, bloom
 - Physically based rendering
 - Raymarching techniques (SSR ?)
