@@ -1,5 +1,7 @@
 *Welcome to the GL_Template wiki!*
 
+> Note: this project started as a step-by-step OpenGL tutorial and graphics introduction. It has slowly moved away from this initial goal ; while browsing the code can remain instructional, the wiki is not updated anymore.
+
 # Steps
 - Theoretical introduction
 - Technical introduction
